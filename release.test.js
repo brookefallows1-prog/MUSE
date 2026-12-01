@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {rooms,fresh,validate} from './core.js';import {interfaces} from './production.js';import {upgrade} from './engine.js';import {readFileSync} from 'node:fs';
+test('release destination and interface registry',()=>{assert.equal(new Set(rooms).size,20);assert.equal(new Set(interfaces).size,7)});
+test('legacy project survives upgrade and JSON roundtrip',()=>{const p=fresh();p.name='Legacy';p.steps[3][7]=true;const q=upgrade(validate(JSON.parse(JSON.stringify(p))));assert.equal(q.name,p.name);assert.deepEqual(q.steps,p.steps);assert.deepEqual(upgrade(validate(JSON.parse(JSON.stringify(q)))),q)});
+test('release cache version differs from previous version',()=>assert.match(readFileSync('sw.js','utf8'),/muse-shell-20-rc1/));

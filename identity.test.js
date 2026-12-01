@@ -1,0 +1,6 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {identityState,snapshot,releaseTasks} from './identity.js';import {fresh} from './core.js';import {catalog} from './library.js';import {upgrade} from './engine.js';
+test('legacy identity defaults',()=>{const p=upgrade(fresh());assert.equal(p.identity.layout,'Spacious');assert.equal(p.identity.release.done.length,8)});
+test('identity round trip',()=>{const p=upgrade(fresh());p.identity.alias='Producer';p.identity.accent='#123456';assert.deepEqual(upgrade(JSON.parse(JSON.stringify(p))).identity,p.identity)});
+test('collections validate and deduplicate',()=>{const p=identityState({identity:{collections:[{name:'Kit',ids:[catalog[0].id,catalog[0].id,'bad']}]}});assert.deepEqual(p.identity.collections[0].ids,[catalog[0].id])});
+test('showcase is independent',()=>{const p=fresh(),c=snapshot(p);p.steps[0][0]=false;assert.equal(c.pattern[0][0],true)});
+test('invalid preferences sanitized',()=>{const p=identityState({identity:{accent:'bad',layout:'bad',release:{done:[true,'yes']}}});assert.equal(p.identity.accent,'');assert.equal(p.identity.layout,'Spacious');assert.deepEqual(p.identity.release.done,[true,...Array(releaseTasks.length-1).fill(false)])});

@@ -1,0 +1,3 @@
+Chromium launched
+390 Error('Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:18743/\nCall log:\n  - navigating to "http://127.0.0.1:18743/", waiting until "load"\n')
+1280 Error('Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:18743/\nCall log:\n  - navigating to "http://127.0.0.1:18743/", waiting until "load"\n')

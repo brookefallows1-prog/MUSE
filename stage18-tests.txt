@@ -1,0 +1,356 @@
+
+> test
+> node --test
+
+TAP version 13
+# Subtest: 100 unique lessons with guidance
+ok 1 - 100 unique lessons with guidance
+  ---
+  duration_ms: 1.4267
+  type: 'test'
+  ...
+# Subtest: all practice patterns valid and independent
+ok 2 - all practice patterns valid and independent
+  ---
+  duration_ms: 1.203737
+  type: 'test'
+  ...
+# Subtest: progress filters invalid entries
+ok 3 - progress filters invalid entries
+  ---
+  duration_ms: 0.861732
+  type: 'test'
+  ...
+# Subtest: academy survives legacy backup validation
+ok 4 - academy survives legacy backup validation
+  ---
+  duration_ms: 2.339167
+  type: 'test'
+  ...
+# Subtest: all arcade activities unique
+ok 5 - all arcade activities unique
+  ---
+  duration_ms: 1.043009
+  type: 'test'
+  ...
+# Subtest: difficulty changes sequence length
+ok 6 - difficulty changes sequence length
+  ---
+  duration_ms: 0.229689
+  type: 'test'
+  ...
+# Subtest: sequence scoring
+ok 7 - sequence scoring
+  ---
+  duration_ms: 0.220435
+  type: 'test'
+  ...
+# Subtest: progress migration and validation
+ok 8 - progress migration and validation
+  ---
+  duration_ms: 3.196433
+  type: 'test'
+  ...
+# Subtest: legacy project retained
+ok 9 - legacy project retained
+  ---
+  duration_ms: 5.037983
+  type: 'test'
+  ...
+# Subtest: automation interpolation
+ok 10 - automation interpolation
+  ---
+  duration_ms: 0.384115
+  type: 'test'
+  ...
+# Subtest: bar blocks silence selected track
+ok 11 - bar blocks silence selected track
+  ---
+  duration_ms: 1.680319
+  type: 'test'
+  ...
+# Subtest: reject dangling clip
+ok 12 - reject dangling clip
+  ---
+  duration_ms: 0.721767
+  type: 'test'
+  ...
+# Subtest: take roundtrip
+ok 13 - take roundtrip
+  ---
+  duration_ms: 1.264344
+  type: 'test'
+  ...
+# Subtest: 20 unique destinations
+ok 14 - 20 unique destinations
+  ---
+  duration_ms: 1.687397
+  type: 'test'
+  ...
+# Subtest: valid backup round trip
+ok 15 - valid backup round trip
+  ---
+  duration_ms: 1.812914
+  type: 'test'
+  ...
+# Subtest: reject malformed backup
+ok 16 - reject malformed backup
+  ---
+  duration_ms: 2.045187
+  type: 'test'
+  ...
+# Subtest: timing
+ok 17 - timing
+  ---
+  duration_ms: 0.131727
+  type: 'test'
+  ...
+# Subtest: pitch
+ok 18 - pitch
+  ---
+  duration_ms: 0.259994
+  type: 'test'
+  ...
+# Subtest: independent projects
+ok 19 - independent projects
+  ---
+  duration_ms: 0.223323
+  type: 'test'
+  ...
+# Subtest: legacy project migration preserves original fields
+ok 20 - legacy project migration preserves original fields
+  ---
+  duration_ms: 1.92053
+  type: 'test'
+  ...
+# Subtest: reject invalid DSP settings
+ok 21 - reject invalid DSP settings
+  ---
+  duration_ms: 0.368405
+  type: 'test'
+  ...
+# Subtest: schedule drum and melody at identical time
+ok 22 - schedule drum and melody at identical time
+  ---
+  duration_ms: 0.726619
+  type: 'test'
+  ...
+# Subtest: PCM WAV header and samples
+ok 23 - PCM WAV header and samples
+  ---
+  duration_ms: 0.345158
+  type: 'test'
+  ...
+# Subtest: legacy identity defaults
+ok 24 - legacy identity defaults
+  ---
+  duration_ms: 4.48048
+  type: 'test'
+  ...
+# Subtest: identity round trip
+ok 25 - identity round trip
+  ---
+  duration_ms: 3.361471
+  type: 'test'
+  ...
+# Subtest: collections validate and deduplicate
+ok 26 - collections validate and deduplicate
+  ---
+  duration_ms: 0.381019
+  type: 'test'
+  ...
+# Subtest: showcase is independent
+ok 27 - showcase is independent
+  ---
+  duration_ms: 0.727754
+  type: 'test'
+  ...
+# Subtest: invalid preferences sanitized
+ok 28 - invalid preferences sanitized
+  ---
+  duration_ms: 0.600094
+  type: 'test'
+  ...
+# Subtest: all destinations and interfaces remain distinct
+ok 29 - all destinations and interfaces remain distinct
+  ---
+  duration_ms: 1.175498
+  type: 'test'
+  ...
+# Subtest: legacy project survives full upgrade and JSON round trip
+ok 30 - legacy project survives full upgrade and JSON round trip
+  ---
+  duration_ms: 3.340661
+  type: 'test'
+  ...
+# Subtest: history retains complete project data across undo and redo
+ok 31 - history retains complete project data across undo and redo
+  ---
+  duration_ms: 0.95251
+  type: 'test'
+  ...
+# Subtest: 3000 unique recipes and 30 packs
+ok 32 - 3000 unique recipes and 30 packs
+  ---
+  duration_ms: 2.743483
+  type: 'test'
+  ...
+# Subtest: every recipe generates finite non-silent bounded audio
+ok 33 - every recipe generates finite non-silent bounded audio
+  ---
+  duration_ms: 4301.313573
+  type: 'test'
+  ...
+# Subtest: deterministic recipe
+ok 34 - deterministic recipe
+  ---
+  duration_ms: 2.102328
+  type: 'test'
+  ...
+# Subtest: legacy migration and vault backup round trip
+ok 35 - legacy migration and vault backup round trip
+  ---
+  duration_ms: 2.289705
+  type: 'test'
+  ...
+# Subtest: invalid vault references removed
+ok 36 - invalid vault references removed
+  ---
+  duration_ms: 0.223891
+  type: 'test'
+  ...
+# Subtest: legacy mixer defaults preserve data
+ok 37 - legacy mixer defaults preserve data
+  ---
+  duration_ms: 3.786494
+  type: 'test'
+  ...
+# Subtest: mixer round trip
+ok 38 - mixer round trip
+  ---
+  duration_ms: 1.934208
+  type: 'test'
+  ...
+# Subtest: reject invalid EQ
+ok 39 - reject invalid EQ
+  ---
+  duration_ms: 0.934606
+  type: 'test'
+  ...
+# Subtest: solo and mute
+ok 40 - solo and mute
+  ---
+  duration_ms: 1.467504
+  type: 'test'
+  ...
+# Subtest: meter reads actual samples
+ok 41 - meter reads actual samples
+  ---
+  duration_ms: 0.556516
+  type: 'test'
+  ...
+# Subtest: kick duck envelope
+ok 42 - kick duck envelope
+  ---
+  duration_ms: 0.640796
+  type: 'test'
+  ...
+# Subtest: seven distinct interfaces
+ok 43 - seven distinct interfaces
+  ---
+  duration_ms: 1.024221
+  type: 'test'
+  ...
+# Subtest: block edits shared steps
+ok 44 - block edits shared steps
+  ---
+  duration_ms: 1.936259
+  type: 'test'
+  ...
+# Subtest: trim reverse preserves source
+ok 45 - trim reverse preserves source
+  ---
+  duration_ms: 0.473439
+  type: 'test'
+  ...
+# Subtest: production settings survive backup
+ok 46 - production settings survive backup
+  ---
+  duration_ms: 3.199472
+  type: 'test'
+  ...
+# Subtest: invalid edits sanitized
+ok 47 - invalid edits sanitized
+  ---
+  duration_ms: 0.261618
+  type: 'test'
+  ...
+# Subtest: legacy project migration
+ok 48 - legacy project migration
+  ---
+  duration_ms: 5.143345
+  type: 'test'
+  ...
+# Subtest: six additional instruments
+ok 49 - six additional instruments
+  ---
+  duration_ms: 2.534026
+  type: 'test'
+  ...
+# Subtest: trim and reverse preserve source
+ok 50 - trim and reverse preserve source
+  ---
+  duration_ms: 0.902059
+  type: 'test'
+  ...
+# Subtest: stretch duration and finite output
+ok 51 - stretch duration and finite output
+  ---
+  duration_ms: 36.779767
+  type: 'test'
+  ...
+# Subtest: sample backup round trip
+ok 52 - sample backup round trip
+  ---
+  duration_ms: 3.134862
+  type: 'test'
+  ...
+# Subtest: reject invalid sample data
+ok 53 - reject invalid sample data
+  ---
+  duration_ms: 0.145618
+  type: 'test'
+  ...
+# Subtest: history independent and reversible
+ok 54 - history independent and reversible
+  ---
+  duration_ms: 5.365515
+  type: 'test'
+  ...
+# Subtest: history bounded
+ok 55 - history bounded
+  ---
+  duration_ms: 0.423404
+  type: 'test'
+  ...
+# Subtest: encrypted round trip and wrong password
+ok 56 - encrypted round trip and wrong password
+  ---
+  duration_ms: 645.961321
+  type: 'test'
+  ...
+# Subtest: malformed backup rejected
+ok 57 - malformed backup rejected
+  ---
+  duration_ms: 0.464822
+  type: 'test'
+  ...
+1..57
+# tests 57
+# suites 0
+# pass 57
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4610.463127

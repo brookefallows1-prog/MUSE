@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {readFileSync,existsSync,readdirSync} from 'node:fs';import {assets} from './offline-assets.js';
+test('offline assets include every application module and exist',()=>{for(const a of assets)assert.ok(existsSync(a),a);for(const f of readdirSync('.').filter(f=>f.endsWith('.js')&&!f.endsWith('.test.js')&&!['sw.js','offline-assets.js'].includes(f)))assert.ok(assets.includes('./'+f),f)});
+test('manifest installation resources exist',()=>{const m=JSON.parse(readFileSync('manifest.webmanifest'));assert.equal(m.display,'standalone');for(const i of m.icons)assert.ok(existsSync(i.src));assert.equal(m.scope,'./')});
+test('worker does not delete unrelated caches or force activation',()=>{const s=readFileSync('sw.js','utf8');assert.ok(s.includes("startsWith('muse-shell-')"));assert.ok(!s.includes('skipWaiting'));assert.ok(!s.includes('indexedDB'))});

@@ -1,0 +1,5 @@
+# MUSE 1.0 RC1
+Stage 19 baseline. Changes: basic Remix Factory rhythm reverse/rotate preview and explicit apply/discard; repeated-pattern highlight wraps across arrangement bars; explicit HTML head; release branding and new isolated shell cache. No storage schema or database changes. 63 Node tests pass, including registry counts, legacy JSON roundtrip and cache version. Chromium launched but navigation blocked at both 390x844 and 1280x800; no live screens, audio, storage, offline or device verification. See stage20-browser.txt and stage20-tests.txt. Stage 18 audit remains relevant except basic Remix Factory now exists. This is a prototype release candidate, not a verified professional DAW. See CLAUDE-HANDOFF.md for outstanding work and DEPLOYMENT.md for recovery. Back up before updating on the same origin.
+
+## Master checklist
+1–4 design foundations; 5 cinematic artwork deferred; 6 architecture foundation; 7–17 functional foundations with limitations; 18 source integration audit partial; 19 deployment configuration implemented, runtime unverified; 20 release candidate packaged, live verification blocked. No stage is certified production-ready.
